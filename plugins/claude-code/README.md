@@ -1,3 +1,5 @@
+<img src="../../assets/edition-claude-code.jpg" alt="Looking down into a long brass-bound card-catalogue drawer under water: cream cards stand in order behind blank brass tabs, and one felt octopus arm lowers a new card into its place">
+
 # Chat Naming for Claude Code
 
 Chat Naming gives each Claude Code session a short, readable title such as `Release pipeline · phase 1 — Roll back failed deploys`. The title comes from the main agent's own understanding of your first real request, so the plugin makes no extra model call. A title you set yourself is never overwritten.

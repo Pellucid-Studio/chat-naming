@@ -1,4 +1,9 @@
-<p align="center"><img src="assets/cover.jpg" alt="A felt octopus in an underwater archive files loose speech-bubble cards, one per arm, into glowing rows of brass pigeonholes"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover.jpg">
+    <img src="assets/cover.webp" alt="A felt octopus in an underwater archive files speech-bubble cards, one per arm, into glowing rows of brass pigeonholes; one arm slides a card into an empty slot, the slot lights up and the octopus blinks, pleased">
+  </picture>
+</p>
 
 # Chat Naming
 
@@ -20,12 +25,24 @@ Later, the titles are what you see when you look for a chat again:
 
 ## Why
 
-Agent apps title a chat from its first message, or not at all. After a week you have a sidebar of "Fix bug", "Help me with this" and "Untitled". Chat Naming asks the agent you are already talking to for a stable topic and a short focus, adds a phase number, and applies the title with the app's own rename function.
+<img src="assets/why.jpg" alt="A dark sea floor scattered with identical blank speech-bubble cards; the nearest are stamped &quot;Untitled&quot;, &quot;Fix bug&quot; and &quot;Untitled&quot;, while an empty brass pigeonhole rack waits unlit in the distance">
+
+Agent apps title a chat from its first message, or not at all. After a week you have a sidebar of "Fix bug", "Help me with this" and "Untitled", and the chat you need is somewhere in it.
+
+## How it works
+
+<img src="assets/how-it-works.jpg" alt="Close-up of the felt octopus holding a cream card in a shaft of light; one arm tip, wet with its own dark ink, lifts away from the freshly written title &quot;Invoice API retries · phase 2 — Backfill script&quot;">
+
+Chat Naming asks the agent you are already talking to for a stable topic and a short focus, adds a phase number, and applies the title with the app's own rename function.
 
 - **No extra model call.** The agent that already understands your task proposes the title as part of its normal turn.
 - **Stable topics, numbered phases.** A continuation of the same work gets the next phase number; a change of focus keeps the topic and phase.
-- **Your titles win.** A title you set yourself is never overwritten: automatic naming freezes for that chat.
-- **Local only.** A small ledger on your machine keeps topics and phases. Nothing is sent to Pellucid Studio or anyone else.
+
+## Your titles win
+
+<img src="assets/your-titles-win.jpg" alt="A row of glowing cream cards in brass pigeonholes; one hand-cut kraft-paper card marked with a small pencil star is left untouched as a felt octopus arm arches over it, carrying a new card to the next empty slot">
+
+A title you set yourself is never overwritten. Rename a chat by hand and automatic naming freezes for that chat; Chat Naming keeps working on the others.
 
 ## Supported apps
 
@@ -67,6 +84,8 @@ Each folder's README has the details: requirements, settings, what runs and what
 `Topic · phase N — focus`, up to 60 characters. Russian titles use `фаза`. A subtask is `Topic · focus`. Topics stay literal, so the same work keeps the same name across chats. Handoff notes connect a new chat to the previous one as its next phase, a branch or a subtask; no chat is ever created automatically.
 
 ## Privacy
+
+<img src="assets/privacy.jpg" alt="In a vast dark sea, the felt octopus sits on a small brass cabinet of glowing filed cards and hugs it with its arms; the cabinet's warm light is the only light, and nothing connects it to the distant surface">
 
 Every edition runs locally. None of them makes network requests of its own, calls a model of its own or sends data to a third party. Each keeps a local ledger of chat ids, topics, phases and titles in a private folder of its app's profile; uninstalling leaves it in place for you to delete. The per-edition READMEs list exactly what each one reads and writes. Product page, privacy and support: [pellucid.studio/chat-naming](https://pellucid.studio/chat-naming/).
 

@@ -1,3 +1,5 @@
+<img src="../../assets/edition-opencode.jpg" alt="A felt octopus arm holds a round brass loupe over a freshly filed card in a brass pigeonhole; through the lens the card's felt fibres show large and sharp">
+
 # Chat Naming for OpenCode (preview)
 
 Gives OpenCode sessions short titles with a topic, a phase number and a focus. The assistant you already use proposes the title through the plugin's `pellucid_name_chat` tool; the plugin writes it with OpenCode's own session API and reads it back. Version 0.1.1, built for OpenCode 1.15.13; runs on macOS, Linux and Windows. This is a preview: the title write and readback passed on OpenCode 1.15.13, broader acceptance is still open.

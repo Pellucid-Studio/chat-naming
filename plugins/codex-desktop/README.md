@@ -1,3 +1,5 @@
+<img src="../../assets/edition-codex-desktop.jpg" alt="On the archive's felt-covered front counter, a felt octopus arm rests its curled tip on a polished brass desk bell beside a blank card waiting to be named">
+
 # Chat Naming for Codex Desktop
 
 Gives your local Codex Desktop chats short titles with a topic, a phase number and a focus, such as `Checkout · phase 1 — Refund retries`. It runs as skills inside Codex and uses Codex Desktop's built-in title action. Version 0.2.2, macOS and Windows.
